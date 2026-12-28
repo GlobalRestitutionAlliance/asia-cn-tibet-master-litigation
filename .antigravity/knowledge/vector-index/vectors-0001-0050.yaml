@@ -1,0 +1,35 @@
+# Vector index — SKELETONS derived 1:1 from README historical anchors. Zero asserted
+# content: every vector is PENDING_PRIMARY_SOURCE with null source hash. Upgrade only
+# via Phase F capture + Phase G citation population under
+# NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT.
+campaign: asia-cn-tibet-master-litigation
+generated_at: 2026-12-28T21:22:56Z
+vectors:
+  - vector_id: TIB-VEC-0001
+    title: "1950-51 'Seventeen Point Agreement' and its contested validity (verify texts and signatures)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: TIB-VEC-0002
+    title: "Democratic reforms 1959-61 (verify characterization from multiple source families)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: TIB-VEC-0003
+    title: "Religious, linguistic and cultural-policy documentation (verify with primary + reputable secondary sources)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: TIB-VEC-0004
+    title: "Exile-community administration (CTA) records (verify accessibility)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
